@@ -282,3 +282,80 @@ html {
     color: white;
 }
 
+/* Account Deletion Section */
+.deletion-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.deletion-image {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    background: var(--bg-tertiary);
+}
+
+.deletion-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.deletion-instructions {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.deletion-instructions p {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.deletion-instructions ol {
+    margin-left: 24px;
+    margin-top: 8px;
+}
+
+.deletion-instructions ol li {
+    margin-bottom: 16px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    padding-left: 8px;
+}
+
+.deletion-warning {
+    margin-top: 24px;
+    padding: 16px;
+    background: #fef3c7;
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+    color: #92400e;
+}
+
+.deletion-warning strong {
+    color: #78350f;
+}
+
+@media (max-width: 768px) {
+    .deletion-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .deletion-image {
+        order: 1;
+    }
+    
+    .deletion-instructions {
+        order: 2;
+    }
+}
+
+
+
